@@ -1,0 +1,1 @@
+package com.ads.dental.repo; import com.ads.dental.model.Address; import org.springframework.data.repository.CrudRepository; public interface AddressRepository extends CrudRepository<Address, Long> {}

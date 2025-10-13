@@ -1,0 +1,1 @@
+package com.ads.dental.repo; import com.ads.dental.model.Patient; import org.springframework.data.repository.CrudRepository; import java.util.Optional; public interface PatientRepository extends CrudRepository<Patient, Long> { Optional<Patient> findByPatientNo(String patientNo);}

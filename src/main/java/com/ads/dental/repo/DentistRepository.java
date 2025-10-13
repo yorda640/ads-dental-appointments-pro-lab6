@@ -1,0 +1,1 @@
+package com.ads.dental.repo; import com.ads.dental.model.Dentist; import org.springframework.data.repository.CrudRepository; import java.util.List; public interface DentistRepository extends CrudRepository<Dentist, Long> { List<Dentist> findByLastName(String lastName);}

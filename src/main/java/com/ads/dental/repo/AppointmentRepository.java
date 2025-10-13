@@ -1,0 +1,1 @@
+package com.ads.dental.repo; import com.ads.dental.model.*; import org.springframework.data.repository.CrudRepository; import java.time.*; import java.util.List; public interface AppointmentRepository extends CrudRepository<Appointment, Long> { List<Appointment> findByDentistLastName(String lastName); List<Appointment> findByDate(LocalDate date);}

@@ -1,0 +1,1 @@
+package com.ads.dental.repo; import com.ads.dental.model.UserAccount; import org.springframework.data.repository.CrudRepository; public interface UserRepository extends CrudRepository<UserAccount, Long> {}
